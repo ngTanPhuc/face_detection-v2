@@ -1,0 +1,78 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+conda-meta/
+
+# =========================
+# Conda / Pip
+# =========================
+env_freeze.txt
+requirements_locked.txt
+environment.yml
+
+# =========================
+# YOLO / Ultralytics outputs
+# =========================
+runs/
+wandb/
+ultralytics/runs/
+
+# =========================
+# Datasets (never commit)
+# =========================
+data/
+datasets/
+widerface/
+fddb/
+*.zip
+*.tar
+*.tar.gz
+
+# =========================
+# Model weights
+# =========================
+*.pt
+*.onnx
+*.engine
+
+# =========================
+# Logs & checkpoints
+# =========================
+logs/
+*.log
+checkpoints/
+
+# =========================
+# Jupyter / Colab
+# =========================
+.ipynb_checkpoints/
+*.ipynb
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+.history/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.swp
+*.bak

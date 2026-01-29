@@ -1,0 +1,7 @@
+kaggle>=1.5.12
+opencv-python>=4.8
+numpy>=1.23
+matplotlib>=3.7
+pillow>=9.5
+ultralytics>=8.1.0
+torch>=2.0.0
